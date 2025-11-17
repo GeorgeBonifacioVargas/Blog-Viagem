@@ -1,0 +1,219 @@
+
+
+body {
+    background: linear-gradient(to bottom, #bde0fe, #ffffff);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    min-height: 100vh;
+    height: 10px; 
+}
+
+.box_corpo_da_pagina {
+    margin: 5px auto;   
+    padding: 10px;
+    background-color: #f0f4f5;
+    border-radius: 10px;
+    max-width: 1200px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-style: outset;
+    display: block;     
+    width: 100%;       
+}
+
+
+.box_navegacao_superior {
+    max-width: 1200px; 
+    margin: 10px auto; 
+    background-color: #f0f4f5; 
+    border-radius: 10px;
+    place-items: center;
+    border: 1px solid #ddd;
+    border-style: outset;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+
+
+}
+
+.box_rodape {
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+    background-color: #f0f4f5; 
+    border-radius: 5px;
+    border-top: 2px solid #eee;
+    border-style: outset;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    
+}
+
+h1{
+    font-size: 70px;
+    text-align: center;
+    font-weight: 800;
+    background: linear-gradient(90deg, #3e758f, #7d4caf, #b84580);
+    background-clip: text;
+    color: transparent;
+}
+
+
+h2{
+    font-size: 30px;
+    text-align: center;
+    font-weight: 800;
+    background: linear-gradient(90deg, #3e677a, #6a498b, #723253);
+    background-clip: text;
+    color: transparent;
+}
+
+.inf_pag_coluns h3 {
+    color: rgb(94, 27, 27);
+    font-size: 20px;
+    text-align: center;
+    font-weight: 800;
+    background-clip: text;
+    color: transparen
+    
+}
+
+.txt_intro{
+    font-size: 20px;
+    line-height: 1.3;
+    margin: 10px;
+    text-align: justify;
+    color: rgb(3, 0, 1)
+}
+
+.menu_superior ul {
+    list-style: none; 
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu_superior a {
+    text-decoration: none;
+    color: #6d6262; 
+    font-size: 1.4em;
+    padding: 10px;  
+}
+
+.cartoes{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    place-items: center;
+    gap: 10px 
+}
+
+.menu_superior a:hover {
+    color: #0077b6; 
+}
+
+
+.box_apresentação {
+    padding: 20px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.box_destaques {
+    padding: 20px;
+}
+
+.postes {
+    border: 1px solid #eee; 
+    border-style: outset;
+    padding: 15px;
+    border-radius: 10px;
+    width: 30%;
+    min-width: 250px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.postes img {
+    width: 100%;
+    height: 150px; 
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.postes h3 {
+    margin-bottom: 10px;
+    color: #0077b6; 
+}
+
+.postes p {
+    font-size: 1em;
+    color: #444; 
+}
+
+a {
+    text-decoration: none;
+}
+
+.area_text_post_apresentacao {
+    flex: 2; 
+    padding-right: 20px;
+}
+.area_img_post_apresentacao {
+    flex: 1; 
+}
+
+.box_area_principal_artigo {
+    padding: 30px 20px;
+    line-height: 1.6; 
+    text-align: justify;
+}
+.area_img_post_apresentacao img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.box_area_principal_artigo p {
+    margin-bottom: 15px; 
+}
+
+.box_formulario_contato {
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #f9f9f9; 
+    border-radius: 8px;
+}
+
+.campo_formulario {
+    margin-bottom: 15px;
+}
+
+.campo_formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo_formulario input,
+.campo_formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.botao_enviar {
+    width: 100%;
+    padding: 12px;
+    background-color: #0077b6; 
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.botao_enviar:hover {
+    background-color: #005f91; /* Cor mais escura ao passar o mouse */
+}
